@@ -1,0 +1,51 @@
+{
+  "name": "pmrs-desktop",
+  "version": "1.0.0",
+  "description": "PMRS Windows desktop application",
+  "main": "main.js",
+  "author": "Ministry of Posts and Telecommunications, Republic of Liberia",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win nsis"
+  },
+  "devDependencies": {
+    "electron": "^35.0.0",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "lr.gov.mopt.pmrs",
+    "productName": "PMRS",
+    "directories": {
+      "output": "dist",
+      "buildResources": "assets"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "assets/ministry-logo.png",
+      "assets/pmrs.ico",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": ["x64"]
+        }
+      ],
+      "icon": "assets/pmrs.ico",
+      "artifactName": "PMRS-Desktop-Setup-${version}.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "PMRS",
+      "installerIcon": "assets/pmrs.ico",
+      "uninstallerIcon": "assets/pmrs.ico"
+    }
+  }
+}
