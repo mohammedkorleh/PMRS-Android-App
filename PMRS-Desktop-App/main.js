@@ -12,7 +12,7 @@ function createWindow() {
     show: false,
     title: 'PMRS - Postal Management Revenue System',
     icon: path.join(__dirname, 'assets', 'pmrs.ico'),
-    backgroundColor: '#123B5D',
+    backgroundColor: '#002868',
     autoHideMenuBar: true,
     webPreferences: {
       preload: path.join(__dirname, 'preload.js'),

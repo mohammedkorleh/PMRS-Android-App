@@ -24,6 +24,7 @@
       "main.js",
       "preload.js",
       "assets/ministry-logo.png",
+      "assets/pmrs.ico",
       "package.json"
     ],
     "win": {
