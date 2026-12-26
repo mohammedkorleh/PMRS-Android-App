@@ -5,7 +5,7 @@ This project packages the existing live PMRS website as an installable Windows d
 - Website: https://postal-management-revenue-system.vercel.app/
 - Product name: PMRS
 - Windows installer: NSIS `.exe` (64-bit)
-- App icon: Liberian flag with a mail envelope
+- App icon: Liberian flag with the Ministry seal
 - Desktop and Start Menu shortcuts are created by the installer.
 
 ## Build locally
