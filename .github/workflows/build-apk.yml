@@ -26,10 +26,10 @@ jobs:
           gradle-version: '8.9'
 
       - name: Build PMRS APK
-        run: gradle -p PMRS-Android-App-Project assembleDebug
+        run: gradle -p PMRS-Android-App-main/PMRS-Android-App-Project assembleDebug
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: PMRS-Android-APK
-          path: PMRS-Android-App-Project/app/build/outputs/apk/debug/app-debug.apk
+          path: PMRS-Android-App-main/PMRS-Android-App-Project/app/build/outputs/apk/debug/app-debug.apk
